@@ -1,0 +1,13 @@
+# Ignore home-directory dotfiles/caches while tracking explicit project dotfiles
+/.*
+!.gitignore
+!.gcloudignore
+!.env.example
+
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+upload/
